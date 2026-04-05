@@ -38,3 +38,18 @@ Firefox	⚠️ Partial — app works, but folder sync unavailable. Data saves to
 Safari	⚠️ Partial — app works, but folder sync unavailable. Data saves to browser storage only
 Mobile browsers	⚠️ Layout not optimised for mobile. Use on desktop
 Folder sync (File System Access API) requires a Chromium-based browser. Without it, all data is still saved safely in localStorage — you just won't get the portable JSON files.
+
+Add this section to your README, just before the License section:
+
+
+## Disclaimer
+
+This software is provided as-is, for personal productivity use only.
+
+The author makes no warranties — express or implied — about the reliability, accuracy, or fitness of this app for any particular purpose. Use it at your own risk.
+
+**Your data is your responsibility.** The app stores everything locally on your machine. The author is not liable for any data loss, corruption, or accidental deletion that may occur through use of this software, browser updates, file system changes, or any other cause.
+
+Always keep your own backups. The built-in Download backup feature exists for this reason — use it regularly.
+
+By using this app, you accept full responsibility for your data and any outcomes arising from its use.
